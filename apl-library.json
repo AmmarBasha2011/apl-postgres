@@ -1,20 +1,20 @@
 {
-  "name": "postgres",
-  "package": "postgres",
-  "version": "1.0.0",
-  "title": "مكتبة postgres — مكتبة postgres للغة APL للغة APL",
-  "description": "مكتبة postgres للغة APL. كلمات عربية للغة APL تلف حزمة postgres.",
-  "entry": "postgres_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "postgres"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "postgres"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-postgres"
+ "name": "postgres",
+ "package": "postgres",
+ "version": "1.0.0",
+ "title": "مكتبة postgres للغة APL",
+ "description": "مكتبة postgres للغة APL. كلمات عربية للغة APL تلف حزمة postgres.",
+ "entry": "postgres_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "postgres"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "postgres"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-postgres"
 }
