@@ -3,7 +3,7 @@
  "package": "postgres",
  "version": "1.0.0",
  "title": "مكتبة postgres للغة APL",
- "description": "مكتبة postgres للغة APL. كلمات عربية للغة APL تلف حزمة postgres.",
+ "description": "طبقة عليا لقواعد PostgreSQL بأسماء عربية: المؤشّرات والكائنات والتخزين المؤقت.",
  "entry": "postgres_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
